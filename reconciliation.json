@@ -1,0 +1,16 @@
+{
+  "mongodb_version": "8.0.40-patch-1d3ae863dea",
+  "source_cleaned_rows": 119390,
+  "mongodb_documents": 119390,
+  "q1_source_bookings": 119210,
+  "q1_mongo_bookings": 119210,
+  "q1_source_cancelled": 44199,
+  "q1_mongo_cancelled": 44199,
+  "q2_source_bookings": 35929,
+  "q2_mongo_bookings": 35929,
+  "q2_source_nights": 119390,
+  "q2_mongo_nights": 119390,
+  "q2_source_revenue": 11666705.28,
+  "q2_mongo_revenue": 11666705.28,
+  "group_level_reconciliation": "PASS"
+}

@@ -1,0 +1,55 @@
+{
+  "source_rows": 119390,
+  "source_columns": 32,
+  "cleaned_rows": 119390,
+  "cleaned_columns": 39,
+  "raw_missing": {
+    "children": 4,
+    "country": 488,
+    "agent": 16340,
+    "company": 112593
+  },
+  "clean_missing": {
+    "children": 4,
+    "agent": 16340,
+    "company": 112593
+  },
+  "identical_source_rows_after_first": 31994,
+  "duplicate_booking_ids": 0,
+  "whitespace_cells_changed": 0,
+  "invalid_arrival_dates": 0,
+  "invalid_status_dates": 0,
+  "invalid_cancellation_codes": 0,
+  "invalid_hotel_categories": 0,
+  "invalid_status_consistency": 0,
+  "negative_count_or_lead_time_rows": 0,
+  "zero_guest_rows": 180,
+  "zero_night_rows": 715,
+  "negative_adr_rows": 1,
+  "adr_above_1000_rows": 1,
+  "max_adr": 5400.0,
+  "valid_booking_rows": 119210,
+  "revenue_eligible_all_periods": 74388,
+  "min_arrival": "2015-07-01",
+  "max_arrival": "2017-08-31",
+  "missing_analysis_fields": {
+    "hotel": 0,
+    "market_segment": 0,
+    "is_canceled": 0,
+    "arrival_date": 0,
+    "arrival_period": 0,
+    "adr": 0,
+    "total_nights": 0
+  },
+  "market_segments": [
+    "Aviation",
+    "Complementary",
+    "Corporate",
+    "Direct",
+    "Groups",
+    "Offline TA/TO",
+    "Online TA",
+    "Undefined"
+  ],
+  "nonmatching_references": "Not applicable: one self-contained collection; no external foreign keys."
+}

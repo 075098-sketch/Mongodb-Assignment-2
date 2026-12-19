@@ -1,0 +1,9 @@
+total_bookings,cancelled_bookings,market_segment,cancellation_rate_pct,average_lead_time_days,rank_eligible
+19791,12094,Groups,61.11,187.09,True
+56408,20735,Online TA,36.76,83.07,True
+24182,8302,Offline TA/TO,34.33,135.1,True
+5282,991,Corporate,18.76,22.14,True
+12582,1934,Direct,15.37,49.9,True
+728,89,Complementary,12.23,13.55,True
+2,2,Undefined,100.0,1.5,False
+235,52,Aviation,22.13,4.47,False
